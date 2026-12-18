@@ -1,35 +1,63 @@
-Rania Jarral – Projects
+# Projects
 
-Welcome to my portfolio showcase! This repository is a **read-only showcase** of selected projects:)
+Here are some projects I’ve worked on! Pick a category below to take a look :)
 
----
+- [Business software](#business-software)
+- [AI systems](#ai-systems)
+- [Workflow automation](#workflow-automation)
+- [Connect](#connect)
+- [Other builds](#other-builds)
 
-## Featured Projects
+## Business software
 
-### [Connect – NFC Business Profile Viewer](./connect/README.md)
-A mobile app that displays personalized digital business cards through NFC and QR codes. Includes theme customization, link sharing, and branded layouts.
+| Project | What it does |
+| --- | --- |
+| [Payly](https://www.prax.company/work/payly) · [GitHub project folder](./payly/) | Record payments in the field, reconcile daily collections, and let borrowers check their balances. |
+| [Co-op OS](https://www.prax.company/work/coop-os) | Run a grocery cooperative’s purchasing, inventory, member records, online orders, and finances from one system. |
+| [SitioHealth](https://www.prax.company/work/sitiohealth) | Help outreach volunteers log community visits and let health officers see who is due for follow-up. |
+| [APEX Property Management](https://www.prax.company/work/apex) | Give landlords a place to manage rental properties and rent records. |
+| [Inventory Management](https://www.prax.company/work/inventory-management) | Track stock levels and movements, and flag items that need attention. |
 
-### [Connect Creator – NFC/Link Profile Creator](./connect-creator/README.md)
-A dynamic profile-building app made for admins and affiliates who need to create, manage, and share digital business cards. With distinct modes for Basic and Premium users, it offers a flexible and scalable system to generate stylish profiles linked to QR codes or NFC smart cards.
+## AI systems
 
-### [Connect Profile Editor – NFC Profile Customizer](./profile-editor/README.md)
-A mobile/web app that allows users to edit and personalize their Connect Card profile. Includes login, image uploads, theme styling, and live previews.
+| Project | What it does |
+| --- | --- |
+| [AI Receptionist & Booking Assistant](https://www.prax.company/work/ai-chatbot) | Answer common questions on a business website, collect enquiry details, and guide visitors to booking. |
+| [Multi-Model Research & Review](https://www.prax.company/work/aggregator) | Send a research question through Telegram and get a response after separate research, drafting, and review stages. |
+| [AI Supplier Assessment](https://www.prax.company/work/ai-supplier-assessment) | Prepare a preliminary supplier assessment and keep a record of the team’s review and approval decisions. |
 
-### [PRAX ADMIN – Mobile Business Management](./prax-admin/README.md)
-An internal-use mobile admin app for tracking orders, managing affiliates and clients, and editing team data. Built for operational control in a business setting.
+## Workflow automation
 
-<!-- Uncomment when PaylyDaily is added
-### [PaylyDaily – Lending Dashboard App](./paylydaily/README.md)
-A mobile-first dashboard for managing loans, repayments, and client records. Built for small lending businesses needing streamlined recordkeeping.
--->
+| Project | What it does |
+| --- | --- |
+| [Proposal & Contract Automation](https://www.prax.company/work/proposal-and-contract) | Generate client documents from Notion records and coordinate delivery and team updates. |
+| [Applicant Screening & Shortlisting](https://www.prax.company/work/applicant-screening-chatbot) | Run structured applicant interviews and organize scored responses for human review. |
+| [AI Prospect Research & Email Drafting](https://www.prax.company/work/ai-lead-generation) | Research potential business customers and prepare personalized outreach drafts. |
+| [Support Email Routing](https://www.prax.company/work/support-email-routing) | Sort incoming requests, create tracked tasks, and notify the right team members. |
+| [AI Content Publishing & Comment Management](https://www.prax.company/work/social-media-engine) | Coordinate scheduled posts and manage incoming social media comments. |
 
+## Connect
 
----
+Digital business cards you can share with a tap or a scan.
 
-## About Me
+| Project | What it does |
+| --- | --- |
+| [Connect Profile Viewer](./connect/README.md) | Opens a personalized digital business card from an NFC tap or QR scan. |
+| [Connect Creator](./connect-creator/README.md) | Lets admins and affiliates create, manage, and share digital business card profiles. |
+| [Connect Profile Editor](./profile-editor/README.md) | Lets cardholders update their details, upload images, and preview changes to their profile. |
 
-**Rania Jarral**  
-Email: raniajarral9.email@gmail.com  
-GitHub: [@raniajarral](https://github.com/raniajarral)
+## Other builds
 
----
+| Project | Details |
+| --- | --- |
+| [PRAX Admin](./prax-admin/README.md) | Internal mobile app for tracking orders and managing affiliates, clients, and team records. |
+| [Ontario Clean](./Onterio_Clean/) | Project folder. |
+| [Rania’s website](./rania%27s-website/) | Personal website project folder. |
+
+### Standalone repos
+
+- [The Nook](https://github.com/raniajarral/the_nook)
+- [GoOutWithMe](https://github.com/raniajarral/GoOutWithMe)
+- [Portfolio](https://github.com/raniajarral/portfolio)
+
+[More about PRAX](https://www.prax.company/) · [My GitHub profile](https://github.com/raniajarral)
