@@ -1,39 +1,44 @@
-# Connect Profile Editor – NFC Business Card Customizer
+# Connect Profile Editor
 
-**Type:** Mobile/Web App • **Built With:** Flutter + Firebase Firestore  
-**Status:** Private (Code not publicly available)
+**Source code:** Private.
 
-Connect Cards Editor is a secure customization tool that lets users fully edit their smart NFC business card profiles in real time. Designed for graduates, professionals, and students who use Connect Cards to share digital resumes and contact info.
+## Overview
 
----
+I built the Profile Editor for people who already have a Connect card and want to update what visitors see when they tap it.
 
-## Key Features
+## How it works
 
-- **Secure Login** with authentication
-- **Edit Profile Details**: Username, password, contact info
-- **Upload Profile & Background Images**
-- **Add Social Links**: Validates links before saving
-- **Email & Phone Verification** before updates
-- **Theme Customization**: Choose text colors, fonts, and sizes
-- **Live Previews**: Instantly see how buttons and icons will appear
-- **User-Friendly UI** designed for non-tech users
-- **QR Code Generation** Generate your QR code
-- **Logout** Logout of your account
+Cardholders can change contact details, social links, images, fonts, and colors. A live preview shows what the finished profile will look like before they share it. The editor also supports verification for email and phone updates.
 
----
+## Key features
+
+- **Account and contact details.** Sign in to edit account and contact details. Updates can require email or phone verification.
+- **Profile content.** Upload profile and background images and add validated social links.
+- **Appearance and preview.** Change text colors, fonts, and sizes, and see how buttons and icons look before saving.
+- **Sharing.** Generate a QR code for the updated profile.
 
 ## Preview
 
-- ![screenshot1](login.png)
-- ![screenshot2](profile.png)
-- ![screenshot3](colorpicker.png) 
+<img src="../assets/profile-editor/profile.png" alt="Connect Profile Editor preview" width="360">
+
+<details>
+<summary>More screens</summary>
+
+[Screen 2](../assets/profile-editor/colorpicker.png) · [Screen 3](../assets/profile-editor/login.png)
+
+</details>
+
+## Built with
+
+Flutter · Firebase Firestore
+
+[Back to projects](../README.md)
 
 ---
 
-## Built By
-
-**Rania Jarral**  
-Email: rania.jarral@connectprax.com
-
-
----
+<p align="center">
+  <strong>Want to talk about a project?</strong><br>
+  <a href="mailto:rania.jarral@prax.company"><kbd>EMAIL ME</kbd></a>
+  &nbsp;|&nbsp;
+  <a href="https://www.linkedin.com/in/rania-jarral/"><kbd>CONNECT ON LINKEDIN</kbd></a>
+</p>

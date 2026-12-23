@@ -1,39 +1,41 @@
-# PRAX ADMIN – Mobile Business Management App
+# PRAX Admin
 
-**Type:** Mobile App • **Built With:** Flutter + Firebase Firestore  
-**Status:** Private (Code not publicly available)
+**Source code:** Private.
 
-PRAX ADMIN is a mobile-first backend management app built to streamline order tracking, affiliate performance, and client handling. Designed for business owners and team admins, it centralizes operational control in an intuitive, fast, and flexible interface — all from your phone.
+I built PRAX Admin as a mobile workspace for the team to look up orders, clients, and affiliates while away from a desk.
 
----
+## How it works
 
-## Key Features
+Staff can use search and filters to locate an order, update its status, or edit affiliate details. The app keeps client and team records together through Firebase Firestore.
 
-- **Affiliate Management**: Monitor affiliate performance and account details
-- **Client Management**: View and organize customer profiles
-- **Order Tracking**: Track orders and update their statuses
-- **Search & Filters**: Quickly find clients, orders, or affiliates
-- **Edit Agent Data**: Modify affiliate or team member information on the go
-- **Firebase Firestore Backend**: Realtime, cloud-based database
-- **Mobile-Optimized UI**: Minimal, fast, and easy to use
-- **Coming Soon**:
-  - **Order Confirmation Emails**
-  - **Shipping Status Email Reminders**
+## Key features
 
----
+- **Affiliate records.** Review affiliate accounts and performance, and edit affiliate or team information.
+- **Client and order records.** Find customer profiles, check order progress, and update statuses.
+- **Search and filters.** Look up clients, orders, and affiliates from the mobile interface.
 
 ## Preview
 
-- ![screenshot1](ss1.jpg)
-- ![screenshot2](ss2.jpg)
-- ![screenshot3](ss3.jpg)
-- ![screenshot3](ss4.jpg)
+<img src="../assets/prax-admin/ss1.jpg" alt="PRAX Admin preview" width="360">
+
+<details>
+<summary>More screens</summary>
+
+[Screen 2](../assets/prax-admin/ss2.jpg) · [Screen 3](../assets/prax-admin/ss3.jpg) · [Screen 4](../assets/prax-admin/ss4.jpg)
+
+</details>
+
+## Built with
+
+Flutter · Firebase Firestore
+
+[Back to projects](../README.md)
 
 ---
 
-
-## Built By
-
-**Rania Jarral**  
-Email: raniajarral9.email@gmail.com  
----
+<p align="center">
+  <strong>Want to talk about a project?</strong><br>
+  <a href="mailto:rania.jarral@prax.company"><kbd>EMAIL ME</kbd></a>
+  &nbsp;|&nbsp;
+  <a href="https://www.linkedin.com/in/rania-jarral/"><kbd>CONNECT ON LINKEDIN</kbd></a>
+</p>

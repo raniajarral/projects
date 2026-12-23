@@ -1,36 +1,44 @@
-# Connect Cards – NFC Business Profile
+# Connect Profile Viewer
 
-**Type:** Web • **Built With:** Flutter + Firebase Firestore  
+**Source code:** Private.
 
-Connect Cards is a tap-to-share business profile app built for students, professionals, and freelancers. Users can instantly share a clean, fully customized personal profile using NFC or QR code technology. It focuses on a minimal, elegant presentation of the user’s key information.
+## Overview
 
----
+I worked on a digital business card that students, freelancers, and professionals can share with an NFC tap or QR scan.
 
-## Key Features
+## How it works
 
-- **Display Profile Info**: Name, bio, and occupation
-- **Show Contact Info**: Email and phone (tap-to-call and email)
-- **Social Links**: Instagram, LinkedIn, and more
-- **Profile & Background Images**: Add your personal branding
-- **Custom Themes**: Font, text size, and color customization
-- **QR Code Sharing**: Share via QR for non-NFC devices
-- **Live Styling**: Themes reflect instantly on profile
-- **Fully Responsive**: Optimized for mobile viewing
-- **Upcoming UI changes!!**
----
+The viewer opens a shareable profile with a bio, social links, and tap-to-call or email actions. Cardholders can use their own photos, background, and typography.
+
+## Key features
+
+- **Profile display.** Show a name, bio, occupation, and branded profile and background images.
+- **Contact links.** Let visitors call, email, or open social profiles such as LinkedIn and Instagram.
+- **Theme settings.** Apply custom fonts, text sizes, and colors to the responsive profile.
+- **Sharing.** Open the same profile from an NFC tap or a QR scan.
 
 ## Preview
 
-> This project is private, but here’s a look at what it does:
-https://your-profile.web.app/mobin
-- ![screenshot1](profile2.jpg)
-- ![screenshot2](profile1.jpg)
+<img src="../assets/connect/profile2.jpg" alt="Connect Profile Viewer preview" width="360">
+
+<details>
+<summary>More screens</summary>
+
+[Screen 2](../assets/connect/profile1.jpg)
+
+</details>
+
+## Built with
+
+Flutter · Firebase Firestore
+
+[View a sample profile](https://your-profile.web.app/mobin) · [Back to projects](../README.md)
 
 ---
 
-## 🧑‍💻 Built By
-
-**Rania Jarral**  
-Email: rania.jarral@connectprax.com
-
----
+<p align="center">
+  <strong>Want to talk about a project?</strong><br>
+  <a href="mailto:rania.jarral@prax.company"><kbd>EMAIL ME</kbd></a>
+  &nbsp;|&nbsp;
+  <a href="https://www.linkedin.com/in/rania-jarral/"><kbd>CONNECT ON LINKEDIN</kbd></a>
+</p>

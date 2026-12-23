@@ -1,8 +1,25 @@
-# Rania Jarral - Portfolio Website
+# My website
 
-A clean, modern portfolio website showcasing my development skills and some of services.
+## Overview
 
-## 📁 Project Structure
+I built my website to have one place where I can share what I’ve worked on, explain the services I offer, and make it easy to get in touch.
+
+## How it works
+
+The site includes a personal introduction, featured work, services, and a contact form with input validation. I used separate HTML, CSS, and JavaScript files so I could update the content and styling easily.
+
+## Key features
+
+- **Responsive layout.** The site adapts to mobile, tablet, and desktop.
+- **Portfolio and services.** The site introduces me, shows selected projects, and describes website packages and pricing.
+- **Contact form.** The form validates input before submission.
+- **Front-end details.** The site uses CSS animations, semantic HTML, and metadata.
+
+## Built with
+
+HTML · CSS · JavaScript · [Portfolio repository](https://github.com/raniajarral/portfolio)
+
+## Project structure
 
 ```
 ├── index.html          # Main portfolio website (entry point)
@@ -14,27 +31,19 @@ A clean, modern portfolio website showcasing my development skills and some of s
 └── README.md           # This file 
 ```
 
-## Features
+## Customization
 
-- **Responsive Design** - Works perfectly on mobile, tablet, and desktop
-- **Modern Styling** - Clean, professional design with smooth animations
-- **Contact Form** - Interactive contact form with validation
-- **SEO Optimized** - Proper meta tags and semantic HTML
-- **Fast Loading** - Lightweight and optimized for speed
+- Update the profile copy, service descriptions, and contact links in `index.html`.
+- Change the colors and layout in `styles.css`.
+- Edit interactions in `script.js` and replace photos in `picture/`.
 
-## Sections Included
+[Back to projects](../README.md)
 
-1. **Hero** - Introduction and call-to-action
-2. **About** - Personal bio and skills
-3. **Services** - Portfolio website packages and pricing
-4. **Portfolio** - Featured projects showcase
-5. **Contact** - Contact form and information
+---
 
-The website is built with separate HTML, CSS, and JavaScript files for easy customization:
-
-1. **Colors**: Modify the CSS variables in `styles.css`
-2. **Content**: Update text directly in `index.html`
-3. **Styling**: Edit styles in `styles.css`
-4. **Functionality**: Modify interactions in `script.js`
-5. **Images**: Replace images in the `picture/` folder
-6. **Contact Info**: Update email and GitHub links in the contact section
+<p align="center">
+  <strong>Want to talk about a project?</strong><br>
+  <a href="mailto:rania.jarral@prax.company"><kbd>EMAIL ME</kbd></a>
+  &nbsp;|&nbsp;
+  <a href="https://www.linkedin.com/in/rania-jarral/"><kbd>CONNECT ON LINKEDIN</kbd></a>
+</p>

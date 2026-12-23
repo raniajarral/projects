@@ -1,13 +1,26 @@
-# Payly – Microfinance Admin App(Ongoing)
+# Payly
 
-**Type:** Mobile App • **Built With:** Kotlin (Native Android)  
-**Status:** Private (Code not publicly available)
+**Earlier Android version:** Private source code.
 
-Payly is a microfinance management app built for internal use by lending institutions. It helps admins oversee clients, collectors, and branches, while also generating basic reports, handling interest calculations, profit, and highlighting overdue or bad accounts
+## Problem and solution
 
----
+Built for a Manila-based lender whose collectors recorded cash payments by hand. The team needed to see what each collector received, what they handed in, and what borrowers still owed.
 
-## Key Features
+Payly connects field collections, daily settlements, and loan balances. Collectors can also submit leads. Owners and managers can review collection rates and collector reliability, export CSV reports, and use borrower scores to inform loan limits. Borrowers have a read-only mobile view of their own account.
+
+## System flow
+
+Conceptual workflow based on the public case study.
+
+![Log a collection. The collector records the payment amount, method, and reference. Update the ledger. The payment updates the loan record. Reused reference IDs are flagged. Reconcile collections. Compare the day’s records with the collector’s GCash transfer and flag mismatches.](../assets/payly/system-flow.png)
+
+## Preview
+
+[![Payly owner overview: money collected today, the outstanding total, each collector's settlement status and two alerts.](https://www.prax.company/assets/payly-overview-DGO1AM5d.webp)](https://www.prax.company/work/payly)
+
+## Earlier Android version
+
+My original GitHub notes describe a private native Android admin app built with Kotlin. The current PRAX case study covers the broader collections platform above. These are the features documented for the earlier app.
 
 - **Client Management**
   - Add and update client profiles
@@ -40,17 +53,13 @@ Payly is a microfinance management app built for internal use by lending institu
   - Clean native Android interface built with Kotlin
   - Designed for internal use — not client-facing
 
----
-
-## Preview
-
-> Screenshots are not currently available, but the app includes dashboards, data views, and navigation for clients, collectors, and branches.
+[Read the PRAX case study](https://www.prax.company/work/payly) · [Back to projects](../README.md)
 
 ---
 
-## Being Built By
-
-**Rania Jarral**  
-Email: rania.jarral@connectprax.com
-
----
+<p align="center">
+  <strong>Want to talk about a project?</strong><br>
+  <a href="mailto:rania.jarral@prax.company"><kbd>EMAIL ME</kbd></a>
+  &nbsp;|&nbsp;
+  <a href="https://www.linkedin.com/in/rania-jarral/"><kbd>CONNECT ON LINKEDIN</kbd></a>
+</p>

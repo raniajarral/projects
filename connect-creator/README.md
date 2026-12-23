@@ -1,82 +1,45 @@
-# Connect Cards Creator – Digital Profile Builder for NFC
+# Connect Creator
 
-**Type:** Mobile App • **Built With:** Flutter + Firebase Firestore  
+**Source code:** Private.
 
-Connect Cards Creator is a dynamic profile-building app made for admins and affiliates who need to create, manage, and share digital business cards. With distinct modes for Basic and Premium users, it offers a flexible and scalable system to generate stylish profiles linked to QR codes or NFC smart cards.
+## Overview
 
----
+I built Connect Creator for admins and affiliates who need to set up and manage digital business cards for other people.
 
-## Key Features
+## How it works
 
-- **Secure Login System**
-  - Authenticates users through Firebase using username and password
-  - Determines access level (Basic or Premium) based on user role set by the admin
+The app gives Basic and Premium accounts different editing options. An admin can style and preview the profile, generate a QR code, or write the profile URL to an NFC card. Affiliates can revisit profiles they’ve created and update their details.
 
-- **Role-Based Experience**
-  - **Basic Users**: Access to limited input fields and simplified customization
-  - **Premium Users**: Full access to extended fields, styling options, and advanced sharing tools
+## Key features
 
-- **Profile Builder**
-  - Add personal info: name, username, email, phone number, etc
-  - Upload profile and background images
-  - Set a secure password
-  - Write a short bio or role/occupation and much more
-
-- **Customizable Appearance**
-  - Theme selection: change text colors, layouts, and themes
-  - Font styles and text size options
-  - Live previews to see how elements look in real-time
-
-- **Link & Contact Management**
-  - Add social media and website links
-  - Input is validated to ensure proper format
-  - Provides many platform fields for Premium users
-  - Has multiple country codes to pick from
-
-- **QR Code Integration**
-  - Automatically generate QR codes linked to profiles
-  - Save QR codes locally to your device
-  - Share QR codes via system share sheet
-
-- **NFC Writer**
-  - Write the generated profile URL to an NFC card
-  - Streamlined process for mobile-based writing
-
-- **Affiliate User Management**
-  - View all sub-profiles (users) created under the current account
-  - Edit or update sub-user data directly
-
-- **Profile Sharing**
-  - Share profile URLs through various channels
-  - Designed for easy integration with social or professional platforms
-
-- **More**
-  - Clean, mobile-first design for non-technical users
-  - provides a link to view your profile
-  - is connected to a basic order tracking system in the Admin app
-  - has a order confirmation button that'll send the client an email
-  - Responsive feedback and user-friendly navigation
-
-- **Under Construction**
-  - Working on adding custom fields
-
----
+- **Account access.** Sign in with Firebase. Admins assign Basic or Premium access, which controls available fields, styling, and sharing options.
+- **Profile builder.** Add names, contact details, bios, occupations, and photos. Validate website and social links, and choose an international phone code.
+- **Live styling.** Preview changes to the theme, layout, colors, fonts, and text size.
+- **Sharing.** Generate, save, or share a QR code, or write the profile URL to an NFC card.
+- **Affiliate and order tools.** Manage profiles created under an affiliate account, view the finished profile, track orders through PRAX Admin, and send the client an order confirmation email.
 
 ## Preview
 
-> This project is private, but here’s a look at what it does:
+<img src="../assets/connect-creator/p1.jpg" alt="Connect Creator preview" width="360">
 
-- ![screenshot1](p1.jpg)
-- ![screenshot2](p2.jpg)
-- ![screenshot3](p3.jpg)
-- ![screenshot4](p4.jpg)
-- ![screenshot4](p5.jpg)
+<details>
+<summary>More screens</summary>
+
+[Screen 2](../assets/connect-creator/p2.jpg) · [Screen 3](../assets/connect-creator/p3.jpg) · [Screen 4](../assets/connect-creator/p4.jpg) · [Screen 5](../assets/connect-creator/p5.jpg)
+
+</details>
+
+## Built with
+
+Flutter · Firebase Firestore
+
+[Back to projects](../README.md)
 
 ---
 
-## 🧑‍💻 Built By
-
-**Rania Jarral**  
-Email: rania.jarral@connectprax.com  
-
----
+<p align="center">
+  <strong>Want to talk about a project?</strong><br>
+  <a href="mailto:rania.jarral@prax.company"><kbd>EMAIL ME</kbd></a>
+  &nbsp;|&nbsp;
+  <a href="https://www.linkedin.com/in/rania-jarral/"><kbd>CONNECT ON LINKEDIN</kbd></a>
+</p>
